@@ -1,0 +1,2 @@
+Fictional enterprise procedure: Knowledge governance.
+The document owner must review standard operating procedures every six months. Superseded versions are archived to prevent outdated instructions from appearing in search results. Every approved knowledge article must contain a version number, effective date and accountable owner. Users should consult the latest approved version before making operational decisions.

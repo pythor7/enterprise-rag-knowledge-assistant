@@ -1,0 +1,2 @@
+Fictional enterprise policy: Information classification and handling.
+Information is classified as Public, Internal, Confidential or Restricted. Confidential and Restricted information must not be uploaded to unapproved external services. Personal data should be retained only for the approved retention period. Suspected information leakage must be reported to the data protection team within 24 hours.

@@ -1,0 +1,2 @@
+Fictional enterprise policy: Identity and access management.
+Employees must submit an access request through the internal service desk. The system owner must approve access before an account is granted. Privileged access is reviewed every 90 days. Employees must report lost credentials immediately to the security team. Departing employees have their account access revoked on their last working day.

@@ -1,0 +1,2 @@
+Fictional enterprise procedure: IT helpdesk operations.
+A priority-one incident must be escalated to the incident manager immediately. All support requests must be recorded as tickets in the service desk system. Ticket status is updated at each shift handover. A password reset requires identity verification by the service desk. Planned maintenance must be communicated to affected users in advance.
